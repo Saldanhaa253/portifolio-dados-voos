@@ -28,5 +28,5 @@
 ## O que eu conferi
 - Voos, receita e atraso médio por companhia e por região: conferi no Power BI e bateram com os números da IA.
 - Total de 27 voos cancelados: conferi no SQL e no Power BI.
-- Cancelados por companhia e por região: não conferi no Power BI.
+- Cancelados por companhia e por região: conferi no Power BI.
 - Conclusões que considero fracas: os insights 2, 3 e 5, porque as diferenças são pequenas e os dados são fictícios.
