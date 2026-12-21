@@ -1,2 +1,20 @@
-# portifolio-dados-voos
-Análise de voos fictícios com SQL
+# Análise de voos fictícios com SQL
+
+## Objetivo
+Responder 10 perguntas de negócio sobre voos usando SQL.
+
+## Dados
+600 voos fictícios (arquivo voos_ficticios.csv). Não contém dados reais de nenhuma empresa.
+
+## Ferramentas
+SQLite, DB Browser for SQLite
+
+## Principais resultados
+- Atraso médio dos voos realizados: 16 minutos
+- Receita total: R$ 39,18 milhões
+- Voos por companhia: 142, 140, 134 e 184
+
+## O que aprendi
+- Sintaxe SQL
+- Mostrar, Contar, Ordenar e Olhar status
+- Consultar Receita e Voos atrasados
