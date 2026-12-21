@@ -22,4 +22,4 @@ SQLite, DB Browser for SQLite
 
 ## Dashboard (Power BI)
 ![Dashboard de voos](dashboard_voos.png)
-Medidas criadas em DAX: Total Voos, Receita Total, Atraso Médio, Voos Cancelados e Taxa de Cancelamento. Os números foram conferidos com as consultas SQL.
+Medidas criadas em DAX: Total Voos, Receita Total, Atraso Médio e Taxa de Cancelamento. Os números foram conferidos com as consultas SQL.
