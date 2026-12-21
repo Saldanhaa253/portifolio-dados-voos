@@ -18,3 +18,4 @@ SQLite, DB Browser for SQLite
 - Sintaxe SQL
 - Mostrar, Contar, Ordenar e Olhar status
 - Consultar Receita e Voos atrasados
+# Semana 2: JOIN entre voos e aeroportos para análise por região.
