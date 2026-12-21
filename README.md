@@ -19,3 +19,7 @@ SQLite, DB Browser for SQLite
 - Mostrar, Contar, Ordenar e Olhar status
 - Consultar Receita e Voos atrasados
 # Semana 2: JOIN entre voos e aeroportos para análise por região.
+
+## Dashboard (Power BI)
+![Dashboard de voos](dashboard_voos.png)
+Medidas criadas em DAX: Total Voos, Receita Total, Atraso Médio, Voos Cancelados e Taxa de Cancelamento. Os números foram conferidos com as consultas SQL.
